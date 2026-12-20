@@ -17,7 +17,7 @@ EraseDrive is freemium. The wipe is always free. The signed PDF Certificate of D
 | Team | $499 / yr   | 5 technicians (honor system). All Pro features. |
 | MSP  | $1499 / yr  | Unlimited technicians, multi-tenant. All Team features. |
 
-Buy at [erasedrive.io](https://erasedrive.io) or directly via Gumroad. The license file is emailed within 24 hours of purchase.
+For a license, email support@darkhorseinfosec.com.
 
 **Activating a license:**
 
