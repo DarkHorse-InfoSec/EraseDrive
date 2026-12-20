@@ -1,6 +1,6 @@
 # EraseDrive Licensing - Operator Handbook
 
-This directory contains the dev-only tooling for issuing EraseDrive Pro / Team / MSP licenses. End users never see these scripts. Only Domenic (or a trusted operator) runs them.
+This directory contains the dev-only tooling for issuing EraseDrive Pro / Team / MSP licenses. End users never see these scripts. Only DarkHorse (or a trusted operator) runs them.
 
 ## One-time setup
 
@@ -57,7 +57,7 @@ When you get a Gumroad sale notification:
 | Team | $499 / yr   | 5 technicians, central audit log target | Honor system + annual expiry |
 | MSP  | $1499 / yr  | Unlimited technicians, multi-tenant     | Honor system + annual expiry |
 
-v1 does NOT implement seat counting, central audit collection, or multi-tenant branding. Those are explicitly out of scope per `ship-to-first-dollar/PLAN.md`. The license file communicates the tier, but the app does not enforce per-seat limits. If a Team customer asks for branded PDFs, that is a v1.x roadmap item, not a launch blocker.
+v1 does NOT implement seat counting, central audit collection, or multi-tenant branding. Those are out of scope for v1. The license file communicates the tier, but the app does not enforce per-seat limits. If a Team customer asks for branded PDFs, that is a v1.x roadmap item, not a launch blocker.
 
 ## What to do if a private key leaks
 
@@ -72,7 +72,7 @@ Honor a 30-day grace window where the old key is still trusted alongside the new
 ## What to do if a customer requests a refund
 
 1. Process the Gumroad refund.
-2. Add the customer's license ID to a revocation list. v1 does not have a revocation mechanism - the customer's license continues to work locally. This is acceptable for low-volume v1 sales. If revocation becomes important, see the v1.x roadmap note in `ship-to-first-dollar/PLAN.md`.
+2. Add the customer's license ID to a revocation list. v1 does not have a revocation mechanism - the customer's license continues to work locally. This is acceptable for low-volume v1 sales.
 
 ## Files in this directory
 
